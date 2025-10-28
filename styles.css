@@ -1,0 +1,38 @@
+.datepicker{
+    display: inline-block;
+    border: 1px solid black;
+}
+
+.datepicker-input{
+    border: 1px solid black;
+}
+
+.calendar-icon{
+    width: 20px;
+    margin-left: 15px;
+}
+
+.prev,
+.next{
+    font-weight: bold;
+}
+
+.calendar-weekdays table {
+    width: 100%;
+    margin-top: .75em;
+}
+
+.calendar-days{
+    border: 1px solid black;
+    display: inline-block;
+    width: 100%;
+}
+
+.calendar-days table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.calendar-days table td{
+    border: 1px solid gray;
+}
